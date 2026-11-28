@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+# Explicitly allow major search engines including Google, Bing, Baidu, Shenma
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: yisouspider
+Allow: /
+
+Sitemap: https://vpnbijiao.biz/sitemap.xml

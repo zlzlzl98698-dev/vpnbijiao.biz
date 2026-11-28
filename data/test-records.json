@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "items": [
+    {
+      "recordId": "test-0811-guangsu",
+      "brandId": "guangsu",
+      "brandName": "光速云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T14:32:56+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/光速云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-0819-guangsu-miaoko",
+      "brandId": "guangsu",
+      "brandName": "光速云",
+      "batch": "2026-08-19 光速云 MiaoKo 专项测试归档",
+      "testedAt": "2026-08-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "长沙电信 2Gbps / 广西移动 2Gbps / 河北联通 2Gbps (62节点) + 珠海联通 9Gbps (70节点)",
+      "protocolDisplayed": "Shadowsocks / VLESS / AnyTLS",
+      "toolFamily": "MiaoKo 自定义测试 (主端 4.3.3)",
+      "evidenceImages": [
+        "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-01.jpg",
+        "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-50.jpg",
+        "/reports/guangsu-2026-08-19/photo_2026-08-19_12-13-58.jpg",
+        "/reports/guangsu-2026-08-19/photo_2026-08-19_12-18-40.jpg",
+        "/reports/guangsu-2026-08-19/photo_2026-08-19_12-20-10.jpg"
+      ],
+      "dataStatus": "measured",
+      "limitations": [
+        "三网测试为 6 线程普通测速，70 节点流媒体/速度测试为单线程，不同测试条件不可直接等同"
+      ],
+      "notes": "显示香港专线01~20及新加坡/日本/台湾/美国/欧亚节点实际解锁情况，其中香港专线 OpenAI 标注“仅APP(HK)”、Gemini 部分区域失败"
+    },
+    {
+      "recordId": "test-1019-guangsu",
+      "brandId": "guangsu",
+      "brandName": "光速云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "downloadMbps": 529
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 114
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "downloadMbps": 387
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 135
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "downloadMbps": 18
+        }
+      ],
+      "dataStatus": "conflict",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图",
+        "警告：光速云与小明Cloud 此组 5 项数值完全相同，疑似复制串行，严禁参与独立排名"
+      ]
+    },
+    {
+      "recordId": "test-1019-muguang",
+      "brandId": "muguang",
+      "brandName": "暮光加速",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 26,
+          "downloadMbps": 509
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "downloadMbps": 107
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "downloadMbps": 419
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "downloadMbps": 150
+        },
+        {
+          "region": "美国",
+          "latencyMs": 160,
+          "downloadMbps": 19
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-feimao",
+      "brandId": "feimao",
+      "brandName": "飞猫云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T08:52:30+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/飞猫云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-feimao",
+      "brandId": "feimao",
+      "brandName": "飞猫云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 21,
+          "downloadMbps": 526
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 116
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 45,
+          "downloadMbps": 413
+        },
+        {
+          "region": "日本",
+          "latencyMs": 54,
+          "downloadMbps": 138
+        },
+        {
+          "region": "美国",
+          "latencyMs": 178,
+          "downloadMbps": 14
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-1019-weifeng",
+      "brandId": "weifeng",
+      "brandName": "微风网络",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 25,
+          "downloadMbps": 546
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "downloadMbps": 115
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "downloadMbps": 384
+        },
+        {
+          "region": "日本",
+          "latencyMs": 54,
+          "downloadMbps": 131
+        },
+        {
+          "region": "美国",
+          "latencyMs": 167,
+          "downloadMbps": 17
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-xingdaomeng",
+      "brandId": "xingdaomeng",
+      "brandName": "星岛梦",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T01:48:13+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/星岛梦-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-xingdaomeng",
+      "brandId": "xingdaomeng",
+      "brandName": "星岛梦",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "downloadMbps": 504
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 103
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "downloadMbps": 411
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 136
+        },
+        {
+          "region": "美国",
+          "latencyMs": 177,
+          "downloadMbps": 18
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-1019-xiaoming",
+      "brandId": "xiaoming",
+      "brandName": "小明Cloud",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "downloadMbps": 529
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 114
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "downloadMbps": 387
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 135
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "downloadMbps": 18
+        }
+      ],
+      "dataStatus": "conflict",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图",
+        "警告：光速云与小明Cloud 此组 5 项数值完全相同，疑似复制串行，严禁参与独立排名"
+      ]
+    },
+    {
+      "recordId": "test-1019-wuyou",
+      "brandId": "wuyou",
+      "brandName": "无忧链接",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "downloadMbps": 531
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 107
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "downloadMbps": 418
+        },
+        {
+          "region": "日本",
+          "latencyMs": 55,
+          "downloadMbps": 147
+        },
+        {
+          "region": "美国",
+          "latencyMs": 145,
+          "downloadMbps": 17
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-weitu",
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T13:55:08+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/唯兔云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-weitu",
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "downloadMbps": 500
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 37,
+          "downloadMbps": 100
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "downloadMbps": 414
+        },
+        {
+          "region": "日本",
+          "latencyMs": 56,
+          "downloadMbps": 147
+        },
+        {
+          "region": "美国",
+          "latencyMs": 179,
+          "downloadMbps": 17
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-1019-firefly",
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "downloadMbps": 547
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "downloadMbps": 135
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "downloadMbps": 445
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 147
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "downloadMbps": 30
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-ermao",
+      "brandId": "ermao",
+      "brandName": "二猫云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T10:45:27+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/二猫云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-ermao",
+      "brandId": "ermao",
+      "brandName": "二猫云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "downloadMbps": 481
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "downloadMbps": 118
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "downloadMbps": 407
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "downloadMbps": 143
+        },
+        {
+          "region": "美国",
+          "latencyMs": 134,
+          "downloadMbps": 17
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-yuzhou",
+      "brandId": "yuzhou",
+      "brandName": "宇宙云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T21:04:24+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 9Gbps / 32线程",
+      "protocolDisplayed": "VLESS",
+      "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+      "evidenceImage": "/reports/speedtest-2026-08-11/宇宙云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-0811-u1s1",
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T22:33:29+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/U1S1-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-u1s1",
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 24,
+          "downloadMbps": 538
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "downloadMbps": 107
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "downloadMbps": 414
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 133
+        },
+        {
+          "region": "美国",
+          "latencyMs": 134,
+          "downloadMbps": 20
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-lingmao",
+      "brandId": "lingmao",
+      "brandName": "灵猫网络",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T18:45:40+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/灵猫网络-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-lingmao",
+      "brandId": "lingmao",
+      "brandName": "灵猫网络",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "downloadMbps": 492
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "downloadMbps": 109
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "downloadMbps": 409
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 147
+        },
+        {
+          "region": "美国",
+          "latencyMs": 164,
+          "downloadMbps": 19
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-jilian",
+      "brandId": "jilian",
+      "brandName": "极连云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T22:46:50+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/极连云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-0811-guangnian",
+      "brandId": "guangnian",
+      "brandName": "光年梯",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T14:38:04+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/光年梯-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-0811-yifan",
+      "brandId": "yifan",
+      "brandName": "一翻云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T00:21:30+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/一翻云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-yifan",
+      "brandId": "yifan",
+      "brandName": "一翻云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "downloadMbps": 477
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "downloadMbps": 117
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "downloadMbps": 390
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "downloadMbps": 136
+        },
+        {
+          "region": "美国",
+          "latencyMs": 180,
+          "downloadMbps": 20
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-sogo",
+      "brandId": "sogo",
+      "brandName": "SOGO云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T18:57:59+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/SOGO云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-sogo",
+      "brandId": "sogo",
+      "brandName": "SOGO云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 26,
+          "downloadMbps": 488
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "downloadMbps": 118
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "downloadMbps": 401
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "downloadMbps": 137
+        },
+        {
+          "region": "美国",
+          "latencyMs": 140,
+          "downloadMbps": 17
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-kexin",
+      "brandId": "kexin",
+      "brandName": "可信云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T15:32:35+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/可信云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "date-inferred-from-batch-time-visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "Full calendar date should be checked against the original test record before publication."
+    },
+    {
+      "recordId": "test-0811-sujie",
+      "brandId": "sujie",
+      "brandName": "速界",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T15:39:36+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/速界-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-shanyue",
+      "brandId": "shanyue",
+      "brandName": "闪跃",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "downloadMbps": 548
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 38,
+          "downloadMbps": 110
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "downloadMbps": 383
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "downloadMbps": 144
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "downloadMbps": 18
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    },
+    {
+      "recordId": "test-0811-quanqiu",
+      "brandId": "quanqiu",
+      "brandName": "全球云",
+      "batch": "2026-08-11 实测资料包 V2",
+      "testedAt": "2026-08-11T15:50:43+08:00",
+      "timezone": "Asia/Shanghai",
+      "backend": "珠海联通 5Gbps / 32线程",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "evidenceImage": "/reports/speedtest-2026-08-11/全球云-节点测速实测.png",
+      "dataStatus": "measured",
+      "dateConfidence": "visible-in-image",
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ],
+      "notes": "保留全部原始节点（含0B或异常高延迟节点），仅代表该时间点单次快照"
+    },
+    {
+      "recordId": "test-1019-quanqiu",
+      "brandId": "quanqiu",
+      "brandName": "全球云",
+      "batch": "2026-10-19 文本测速记录（非晚高峰）",
+      "testedAt": "2026-10-19",
+      "timezone": "Asia/Shanghai",
+      "backend": "未标注运营商与测速工具",
+      "metrics": [
+        {
+          "region": "香港",
+          "latencyMs": 25,
+          "downloadMbps": 489
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 37,
+          "downloadMbps": 117
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 45,
+          "downloadMbps": 430
+        },
+        {
+          "region": "日本",
+          "latencyMs": 55,
+          "downloadMbps": 133
+        },
+        {
+          "region": "美国",
+          "latencyMs": 138,
+          "downloadMbps": 18
+        }
+      ],
+      "dataStatus": "historical",
+      "limitations": [
+        "非晚高峰单次记录，缺少运营商、基准带宽与原始截图"
+      ]
+    }
+  ]
+}

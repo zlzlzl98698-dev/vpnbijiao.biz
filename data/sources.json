@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "sources": [
+    {
+      "sourceId": "src-gsy-info",
+      "title": "主推光速云品牌信息.txt",
+      "type": "vendor-supplied",
+      "date": "2026-11-27",
+      "notes": "光速云基础信息、7档套餐、IEPL/IPLC描述、优惠码AMM与注册链接"
+    },
+    {
+      "sourceId": "src-airport-list",
+      "title": "推广机场品牌清单.txt",
+      "type": "vendor-supplied",
+      "date": "2026-11-27",
+      "notes": "32家机场品牌（含2026-08-09历史补充与2026-10-19文本测速记录）"
+    },
+    {
+      "sourceId": "src-speedtest-zip",
+      "title": "机场测速实测资料包_2026-08-11_发布整理版_V2.zip",
+      "type": "measured-screenshot",
+      "date": "2026-08-11",
+      "notes": "16家机场原始1122x1402测速PNG（MAI-TEST-BOT / 喵速）与speedtest-manifest.json"
+    },
+    {
+      "sourceId": "src-gsy-miaoko",
+      "title": "光速云测试图解锁图 (2026-08-19 归档)",
+      "type": "measured-screenshot",
+      "date": "2026-08-19",
+      "notes": "5张MiaoKo三网测速与70节点流媒体/AI解锁截图"
+    },
+    {
+      "sourceId": "src-clients-doc",
+      "title": "第三方代理客户端.txt",
+      "type": "curated-reference",
+      "date": "2026-11-27",
+      "notes": "六大操作系统第三方客户端软件与平台定位"
+    },
+    {
+      "sourceId": "src-github-official",
+      "title": "GitHub 官方开源仓库核查",
+      "type": "official-docs",
+      "date": "2026-11-27",
+      "notes": "核实 Clash Verge Rev、v2rayN、FlClash、Hiddify、Karing、OpenClash、PassWall2、Nikki、HomeProxy 官方仓库地址"
+    },
+    {
+      "sourceId": "src-vpn-official",
+      "title": "传统 VPN 官方网站与公开独立审计资料核查",
+      "type": "official-docs",
+      "date": "2026-11-27",
+      "notes": "核实11家传统VPN管辖权、协议、设备数、审计机构、免费版限制与官方美元/欧元参考价格"
+    }
+  ]
+}

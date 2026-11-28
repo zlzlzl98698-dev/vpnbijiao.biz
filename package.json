@@ -1,0 +1,28 @@
+{
+  "name": "vpnbijiao-biz",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VPN比较 (vpnbijiao.biz) — VitePress SEO/GEO/AEO 产品比较数据库与商业转化平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && pagefind --site docs/.vitepress/dist --output-subdir pagefind && node scripts/generate-rss.mjs && node scripts/audit-all.mjs",
+    "build:site": "vitepress build docs",
+    "search:index": "pagefind --site docs/.vitepress/dist --output-subdir pagefind",
+    "preview": "vitepress preview docs",
+    "audit": "node scripts/audit-all.mjs",
+    "audit:conflicts": "node scripts/audit-conflicts.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:affiliate": "node scripts/audit-affiliate-links.mjs",
+    "keywords:update": "node scripts/cluster-keywords.mjs && node scripts/map-keywords.mjs && node scripts/build-keyword-matrix.mjs",
+    "report:generate": "node scripts/generate-report.mjs"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "traditionalVpnSecurity": [
+    {
+      "brandId": "nordvpn",
+      "jurisdiction": "巴拿马",
+      "allianceRisk": "低（不在五/九/十四眼）",
+      "ramOnly": true,
+      "openSource": false,
+      "audits": ["Deloitte 无日志审计", "PwC 历史审计", "公开漏洞赏金"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "expressvpn",
+      "jurisdiction": "英属维尔京群岛 (BVI)",
+      "allianceRisk": "低（BVI 独立司法区；母公司 Kape）",
+      "ramOnly": true,
+      "openSource": false,
+      "audits": ["PwC 无日志审计", "Cure53 Lightway/TrustedServer 审计", "KPMG 审计"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "surfshark",
+      "jurisdiction": "荷兰",
+      "allianceRisk": "中（九眼联盟成员国，由独立审计对冲）",
+      "ramOnly": true,
+      "openSource": false,
+      "audits": ["Deloitte 无日志审计", "Cure53 基础设施评估"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "proton-vpn",
+      "jurisdiction": "瑞士",
+      "allianceRisk": "低（非欧盟/非五眼，强瑞士隐私法）",
+      "ramOnly": false,
+      "openSource": true,
+      "audits": ["Securitum / Cure53 无日志与客户端审计", "全端开源"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "mullvad",
+      "jurisdiction": "瑞典",
+      "allianceRisk": "中（十四眼成员，但具备零用户数据抗搜查实战记录）",
+      "ramOnly": true,
+      "openSource": true,
+      "audits": ["Cure53 定期代码与基础设施审计", "2023 瑞典警方搜查无数据可扣押记录"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "windscribe",
+      "jurisdiction": "加拿大",
+      "allianceRisk": "高（五眼联盟，依赖 RAM-only 与零日志案例对冲）",
+      "ramOnly": true,
+      "openSource": true,
+      "audits": ["Packetlabs 服务器架构与无日志审计", "希腊法院零日志实证"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "purevpn",
+      "jurisdiction": "英属维尔京群岛 (BVI)",
+      "allianceRisk": "低（已由香港迁至 BVI）",
+      "ramOnly": false,
+      "openSource": false,
+      "audits": ["KPMG Always-On 常态化无日志审计", "Altius IT 审计"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "cyberghost",
+      "jurisdiction": "罗马尼亚",
+      "allianceRisk": "低（不在主要情报联盟，罗马尼亚无强制留存）",
+      "ramOnly": true,
+      "openSource": false,
+      "audits": ["Deloitte 无日志审计", "季度透明度报告"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "ipvanish",
+      "jurisdiction": "美国",
+      "allianceRisk": "高（五眼联盟核心）",
+      "ramOnly": false,
+      "openSource": false,
+      "audits": ["Leviathan 独立无日志审计"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "pia",
+      "jurisdiction": "美国",
+      "allianceRisk": "高（五眼联盟核心，以开源与法庭零日志实证对冲）",
+      "ramOnly": true,
+      "openSource": true,
+      "audits": ["Deloitte 无日志审计", "美国法庭多次传票零日志记录", "全端开源"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    },
+    {
+      "brandId": "tunnelbear",
+      "jurisdiction": "加拿大",
+      "allianceRisk": "高（五眼联盟，母公司 McAfee）",
+      "ramOnly": false,
+      "openSource": false,
+      "audits": ["Cure53 年度公开安全与隐私审计"],
+      "killSwitch": true,
+      "dnsProtection": true,
+      "dataStatus": "verified"
+    }
+  ],
+  "airportSecurityNote": "32家代理机场均未提供公开独立的第三方无日志审计报告（全部标记为 unverified）；机场服务普遍通过订阅鉴权记录账号用量，建议勿在未端到端加密的HTTP站点提交敏感凭证。"
+}

@@ -1,0 +1,1382 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "items": [
+    {
+      "brandId": "guangsu",
+      "brandName": "光速云",
+      "services": {
+        "ChatGPT": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "muguang",
+      "brandName": "暮光加速",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "feimao",
+      "brandName": "飞猫云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "weifeng",
+      "brandName": "微风网络",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "xingdaomeng",
+      "brandName": "星岛梦",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "yinxingren",
+      "brandName": "隐形人",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "xiaoming",
+      "brandName": "小明Cloud",
+      "services": {
+        "ChatGPT": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "wuyou",
+      "brandName": "无忧链接",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "ermao",
+      "brandName": "二猫云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "yuzhou",
+      "brandName": "宇宙云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "lingmao",
+      "brandName": "灵猫网络",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "jilian",
+      "brandName": "极连云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "guangnian",
+      "brandName": "光年梯",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "yifan",
+      "brandName": "一翻云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "sogo",
+      "brandName": "SOGO云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "kexin",
+      "brandName": "可信云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "品牌方明确声明当前缺乏统一实测数据"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "sujie",
+      "brandName": "速界",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌资料强调 AI 场景，但不承诺永久稳定支持"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌资料强调 AI 场景，但不承诺永久稳定支持"
+        },
+        "Gemini": {
+          "status": "vendor_supported",
+          "note": "品牌资料强调 AI 场景，但不承诺永久稳定支持"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "shanyue",
+      "brandName": "闪跃",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "quanqiu",
+      "brandName": "全球云",
+      "services": {
+        "ChatGPT": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Claude": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Gemini": {
+          "status": "node_dependent",
+          "note": "视节点而定（厂商/历史资料）"
+        },
+        "Netflix": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Disney+": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "YouTube": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "HBO Max": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "TikTok": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        },
+        "Spotify": {
+          "status": "vendor_supported",
+          "note": "品牌/资料标注支持（实际受 IP 与地区影响）"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "tiziyun",
+      "brandName": "梯子云",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "lingdong",
+      "brandName": "灵动云",
+      "services": {
+        "ChatGPT": {
+          "status": "measured_supported",
+          "note": "2026-07-20/21 实测 OpenAI 各地区基本全解锁"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "measured_limited",
+          "note": "实测台湾落地识别偏欧（ES）"
+        },
+        "Disney+": {
+          "status": "measured_limited",
+          "note": "实测台湾落地识别偏欧（ES）"
+        },
+        "YouTube": {
+          "status": "measured_limited",
+          "note": "实测新加坡/台湾部分节点送中"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "measured_limited",
+          "note": "2026-07-20/21 实测 TikTok 多失败"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "langwang",
+      "brandName": "浪网",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    },
+    {
+      "brandId": "edgenova",
+      "brandName": "边缘节点 EdgeNova",
+      "services": {
+        "ChatGPT": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Claude": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Gemini": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Netflix": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Disney+": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "YouTube": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "HBO Max": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "TikTok": {
+          "status": "unverified",
+          "note": "待核实"
+        },
+        "Spotify": {
+          "status": "unverified",
+          "note": "待核实"
+        }
+      },
+      "updatedAt": "2026-11-27"
+    }
+  ]
+}

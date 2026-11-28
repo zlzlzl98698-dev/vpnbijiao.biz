@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "vpnDimensions": [
+    { "id": "privacy_security", "name": "隐私与安全功能", "weight": 25, "description": "司法管辖权、无日志审计、RAM-only 服务器、Kill Switch 与加密协议" },
+    { "id": "network_speed", "name": "网络速度", "weight": 20, "description": "基准对比后的下载保留率、高带宽吞吐与协议效率（无实测时不计算总分）" },
+    { "id": "stability", "name": "连接稳定性", "weight": 15, "description": "跨网络环境断线率、重连速度与混淆抗干扰能力" },
+    { "id": "client_compatibility", "name": "客户端兼容性", "weight": 10, "description": "桌面/移动/路由器覆盖、开源透明性与中文界面可用性" },
+    { "id": "price_long_term", "name": "价格与长期成本", "weight": 15, "description": "首购折算月价、续费涨价幅度、退款保障与免费额度" },
+    { "id": "ai_streaming", "name": "AI 与流媒体", "weight": 5, "description": "跨区流媒体与海外 AI 平台访问兼容度（受地区与账号影响）" },
+    { "id": "support_refund", "name": "客服与退款", "weight": 10, "description": "退款天数（14/30/45天）、取消订阅便捷度与 24/7 客服响应" }
+  ],
+  "airportDimensions": [
+    { "id": "network_performance", "name": "网络性能", "weight": 25, "description": "延迟、下载速度与测试记录证据完整度（不同批次不可直接混合排榜）" },
+    { "id": "price_traffic", "name": "价格与流量", "weight": 25, "description": "月付/年付门槛、每 GB 名义成本、不限时包灵活性与重置周期" },
+    { "id": "stability", "name": "连接稳定性", "weight": 20, "description": "专线架构（IEPL/IPLC/BGP）声明、晚高峰表现与异常节点占比" },
+    { "id": "client_compatibility", "name": "客户端兼容性", "weight": 10, "description": "是否兼顾自研客户端与 Clash/Shadowrocket 等第三方通用订阅" },
+    { "id": "ai_streaming", "name": "AI 与流媒体", "weight": 10, "description": "ChatGPT、Claude、Gemini、Netflix、Disney+、YouTube 等支持情况与条件限制" },
+    { "id": "transparency_support", "name": "服务透明度与售后", "weight": 10, "description": "节点/倍率/退款说明清晰度、数据缺口披露诚实度与客服渠道" }
+  ]
+}

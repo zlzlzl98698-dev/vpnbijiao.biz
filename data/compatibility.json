@@ -1,0 +1,550 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "items": [
+    {
+      "brandId": "guangsu",
+      "brandName": "光速云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "提供自研客户端，同时支持 Clash、Shadowrocket 等第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "muguang",
+      "brandName": "暮光加速",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "覆盖 Windows、macOS、iOS、Android、Linux 全平台，客户端形态待官网核实",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "feimao",
+      "brandName": "飞猫云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "仅走专属客户端模式，下载登录即用，不需配 Clash/订阅链接",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "weifeng",
+      "brandName": "微风网络",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端形态未在文本中详写，待核实",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "资料标注支持自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "xingdaomeng",
+      "brandName": "星岛梦",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "1 倍流量且不限设备，客户端形态待官网复核",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "yinxingren",
+      "brandName": "隐形人",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "明确不提供第三方订阅链接，必须使用自带专属客户端（Clash/Shadowrocket 不可用）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "xiaoming",
+      "brandName": "小明Cloud",
+      "proprietaryClient": false,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "支持第三方订阅导入（Clash、Shadowrocket）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "wuyou",
+      "brandName": "无忧链接",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "资料标注 2026 年 10 月起改用官方专属客户端登录即用（汇总表曾备注“订阅无需转换”，存在版本演进差异）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "weitu",
+      "brandName": "唯兔云",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端细节未明示，1 倍流量不限速不限设备",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "firefly",
+      "brandName": "Firefly",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "2026 年 10 月起改用专属客户端下载登录即用（不提供订阅链接）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "ermao",
+      "brandName": "二猫云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "配备独家定制客户端；第三方订阅导入情况未在正文写明",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "yuzhou",
+      "brandName": "宇宙云",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "正文标注“使用方式待核实（不默认专属客户端或订阅链接）”；汇总表曾提“自研客户端”",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "u1s1",
+      "brandName": "U1S1",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端形态未在文本明确说明，待核实",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "lingmao",
+      "brandName": "灵猫网络",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "2026 年 10 月起采用专属客户端下载登录即用（不提供订阅链接）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "jilian",
+      "brandName": "极连云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "资料明确标注支持自研客户端 + 第三方客户端",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "guangnian",
+      "brandName": "光年梯",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "支持自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "yifan",
+      "brandName": "一翻云",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "支持 Hysteria2 / VLESS-Reality / Shadowsocks 三协议，兼容主流第三方客户端",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "sogo",
+      "brandName": "SOGO云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "仅自研客户端（支持 Win/macOS/iOS/Android/主流软路由），不提供订阅链接",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "kexin",
+      "brandName": "可信云",
+      "proprietaryClient": null,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "支持第三方客户端",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "sujie",
+      "brandName": "速界",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "支持自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "shanyue",
+      "brandName": "闪跃",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "专属客户端下载登录即用（不提供订阅链接）",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "quanqiu",
+      "brandName": "全球云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": false,
+      "clients": {
+        "clash-verge-rev": "unsupported",
+        "v2rayn": "unsupported",
+        "flclash": "unsupported",
+        "shadowrocket": "unsupported",
+        "stash": "unsupported",
+        "openclash": "unsupported",
+        "hiddify": "unsupported"
+      },
+      "notes": "专属客户端下载登录即用，不提供订阅链接",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "自研客户端 + 第三方订阅导入",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "tiziyun",
+      "brandName": "梯子云",
+      "proprietaryClient": true,
+      "thirdPartySubscription": true,
+      "clients": {
+        "clash-verge-rev": "supported",
+        "v2rayn": "supported",
+        "flclash": "supported",
+        "shadowrocket": "supported",
+        "stash": "supported",
+        "openclash": "supported",
+        "hiddify": "partial_or_supported"
+      },
+      "notes": "核心卖点为“自研全平台一键登录客户端 + 支持通用订阅双支持”",
+      "dataStatus": "vendor"
+    },
+    {
+      "brandId": "lingdong",
+      "brandName": "灵动云",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端支持详情待最新官网核实",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "langwang",
+      "brandName": "浪网",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端与协议字段待核实",
+      "dataStatus": "unverified"
+    },
+    {
+      "brandId": "edgenova",
+      "brandName": "边缘节点 EdgeNova",
+      "proprietaryClient": null,
+      "thirdPartySubscription": null,
+      "clients": {
+        "clash-verge-rev": "unverified",
+        "v2rayn": "unverified",
+        "flclash": "unverified",
+        "shadowrocket": "unverified",
+        "stash": "unverified",
+        "openclash": "unverified",
+        "hiddify": "unverified"
+      },
+      "notes": "客户端形态与具体协议待核实",
+      "dataStatus": "unverified"
+    }
+  ]
+}

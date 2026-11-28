@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-11-27",
+  "items": [
+    {
+      "id": "gq-1",
+      "question": "VPN 和代理机场到底有什么区别？",
+      "targetUrl": "/compare/vpn-vs-airport/",
+      "answerSummary": "传统 VPN（如 NordVPN、Proton VPN）采用 WireGuard/OpenVPN 加密全局隧道并主打隐私司法管辖与无日志审计；代理机场（如光速云、星岛梦）基于 VLESS/Trojan/Shadowsocks 与中转/IEPL 专线按月流量计费，侧重中国内地跨境连接效率与流媒体/AI 分流。",
+      "dataStatus": "verified"
+    },
+    {
+      "id": "gq-2",
+      "question": "光速云 99 元一年的轻量版套餐究竟是每月 59GB 还是 69GB？",
+      "targetUrl": "/brands/guangsu/",
+      "answerSummary": "本站审计发现《主推光速云品牌信息.txt》第 8 行摘要写“59GB”，而第 26 行及清单套餐表写“69GB/月”。该字段已标记为 conflict，折算月成本为 ¥8.25/月（¥99÷12），建议下单前以光速云结账页实时显示为准。",
+      "dataStatus": "conflict"
+    },
+    {
+      "id": "gq-3",
+      "question": "为什么小明Cloud 的 365 天 600G/2000G 套餐不能按每月 600G 计算？",
+      "targetUrl": "/brands/xiaoming/",
+      "answerSummary": "小明Cloud 的“365天-600G (¥20)”与“365天-2000G (¥40)”属于一年周期共享总流量包，耗尽即止而非每月 1 号重置，其名义单位成本分别为 ¥0.033/GB 与 ¥0.020/GB。",
+      "dataStatus": "verified"
+    },
+    {
+      "id": "gq-4",
+      "question": "哪些机场不能使用 Clash Verge Rev 或 Shadowrocket？",
+      "targetUrl": "/tools/compatibility/",
+      "answerSummary": "根据现有品牌资料，飞猫云、隐形人、Firefly（2026-10起）、灵猫网络（2026-10起）、SOGO云、闪跃、全球云、无忧链接（2026-10起）采用专属客户端模式且不提供通用订阅链接；光速云、梯子云、速界等则同时支持自研客户端与第三方订阅导入。",
+      "dataStatus": "vendor"
+    },
+    {
+      "id": "gq-5",
+      "question": "Proton VPN 和 Mullvad 在续费价格与隐私审计上有什么核心区别？",
+      "targetUrl": "/compare/vpn/proton-vpn-vs-mullvad/",
+      "answerSummary": "Mullvad 采用极简 €5/月统一定价无续费涨价套路且无需邮箱注册，但不以流媒体解锁为目标；Proton VPN 位于瑞士、客户端开源并有免费不限流量基础层，付费版两年约 $2.99/月且续费价格上升。",
+      "dataStatus": "verified"
+    },
+    {
+      "id": "gq-6",
+      "question": "NekoBox for Android 和 Nikki 安装前有哪些必须注意的风险？",
+      "targetUrl": "/clients/",
+      "answerSummary": "NekoBox 官方仓库明确提示维护资源有限且警告切勿使用被第三方控制的 Google Play 同名版本；OpenWrt 路由插件 Nikki 硬性要求系统版本为 OpenWrt 24.10 及以上。",
+      "dataStatus": "verified"
+    }
+  ]
+}
